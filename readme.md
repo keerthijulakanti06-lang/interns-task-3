@@ -1,109 +1,173 @@
-# Resume Screening System | Machine Learning Task 3
+# 🤖 AI Resume Screening System
+### Future Interns | Machine Learning Internship | Task 3
 
-**Future Interns – Machine Learning Internship 2026**
+## 📌 Project Overview
 
-## Project Overview
+The **AI Resume Screening System** is a Machine Learning and Natural Language Processing (NLP) project developed as part of Task 3 of the Future Interns Machine Learning Internship.
 
-The Resume Screening System is a machine learning project that analyzes candidate resumes and compares them with a given job description using Natural Language Processing (NLP) and TF-IDF-based cosine similarity.
+This project demonstrates an automated approach to resume screening by analyzing candidate information, comparing resumes with job requirements, calculating similarity scores, and ranking candidates based on their relevance.
 
-It automatically calculates matching scores, ranks candidates, extracts skills, and identifies missing skills.
+Using **TF-IDF Vectorization and Cosine Similarity**, the system provides a structured way to evaluate and compare candidate profiles.
 
-## Objectives
+## 🎯 Project Objectives
 
-- Automate resume matching with job descriptions.
-- Extract relevant technical skills.
-- Calculate candidate matching scores.
-- Rank candidates based on textual similarity.
-- Identify missing skills.
-- Visualize candidate analysis through graphs.
+- Automate the resume screening process.
+- Analyze resume-related text data.
+- Identify relevant candidate skills.
+- Compare resumes with job descriptions.
+- Calculate similarity scores.
+- Rank candidates based on matching scores.
+- Generate visual insights from screening results.
 
-## Technologies Used
+## 🛠️ Technologies & Libraries
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Scikit-learn
-- Natural Language Processing (NLP)
-- TF-IDF Vectorization
-- Cosine Similarity
+| Technology | Purpose |
+|---|---|
+| Python | Core programming |
+| Pandas | Data manipulation |
+| NumPy | Numerical computation |
+| Scikit-learn | Machine Learning |
+| NLTK | Natural Language Processing |
+| TF-IDF | Text vectorization |
+| Cosine Similarity | Resume matching |
+| Matplotlib | Data visualization |
 
-## Project Structure
+## ⚙️ Project Workflow
+
+1. **Data Loading:** Load the available resume-related dataset.
+2. **Data Preprocessing:** Clean and prepare text data.
+3. **Text Vectorization:** Convert textual information into numerical features using TF-IDF.
+4. **Similarity Calculation:** Apply Cosine Similarity to compare candidate profiles.
+5. **Candidate Ranking:** Rank candidates according to their matching scores.
+6. **Result Generation:** Export candidate ranking results into a CSV file.
+7. **Visualization:** Generate graphical representations of the results.
+
+## 📂 Repository Structure
 
 ```text
-RESUME-SCREENING-SYSTEM/
-│
-├── data/
-├── outputs/
-│   ├── candidate_ranking.csv
-│   ├── candidate_ranking.png
-│   ├── skill_analysis.png
-│   └── score_distribution.png
+interns-task-3/
 │
 ├── main.py
 ├── requirements.txt
+├── candidate_ranking.csv
+├── candidate_ranking.png
+├── score_distribution.png
+├── skill_analysis.png
 └── README.md
 ```
 
-## Methodology
+## 📊 Project Results & Visualizations
 
-1. Resume Data Collection – Prepare sample candidate resume data.
-2. Text Preprocessing – Clean and normalize text.
-3. Feature Extraction – Convert text into numerical features using TF-IDF.
-4. Similarity Calculation – Compare resumes with job descriptions using cosine similarity.
-5. Skill Extraction – Identify technical skills from candidate resumes.
-6. Candidate Ranking – Rank candidates based on matching scores.
-7. Data Visualization – Generate graphs for candidate and skill analysis.
+### 1. Candidate Ranking
 
-## Results and Visualizations
+Displays the ranking of candidates based on their resume matching scores.
 
-The project generates three visualizations:
+![Candidate Ranking](candidate_ranking.png)
 
-- Candidate Resume Matching Scores
-- Candidate Skill Distribution
-- Resume Match Score Distribution
+### 2. Score Distribution
 
-It also exports candidate rankings and skill analysis into a CSV file.
+Visualizes the distribution of similarity scores across candidates.
 
-## How to Run
+![Score Distribution](score_distribution.png)
 
-**1. Clone the repository**
+### 3. Skill Analysis
+
+Presents an overview of candidate skill analysis.
+
+![Skill Analysis](skill_analysis.png)
+
+## 📁 Generated Outputs
+
+| File | Description |
+|---|---|
+| `candidate_ranking.csv` | Candidate ranking results |
+| `candidate_ranking.png` | Candidate ranking visualization |
+| `score_distribution.png` | Similarity score distribution |
+| `skill_analysis.png` | Skill analysis visualization |
+
+## 🚀 How to Run the Project
+
+### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/keerthijulakanti06-lang/interns-task-3.git
 ```
 
-**2. Install dependencies**
+### Step 2: Navigate to the Project Directory
+
+```bash
+cd interns-task-3
+```
+
+### Step 3: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-**3. Run the project**
+### Step 4: Execute the Project
 
 ```bash
 python main.py
 ```
 
-## Key Learning Outcomes
+## 🌟 Key Features
 
-- Practical implementation of NLP techniques.
-- Understanding TF-IDF and cosine similarity.
-- Text preprocessing and feature extraction.
-- Machine learning-based text matching.
-- Data visualization using Python.
+- NLP-based text processing.
+- TF-IDF feature extraction.
+- Cosine Similarity-based resume matching.
+- Candidate ranking.
+- Matching score analysis.
+- Skill analysis.
+- Automated CSV result generation.
+- Graphical result visualization.
 
-## Limitations
+## 💡 Applications
 
-This prototype uses sample resume data and basic keyword-based skill extraction. Similarity scores indicate textual overlap and should not be treated as measures of a candidate's overall ability or suitability.
+- Recruitment assistance.
+- Resume analysis.
+- Candidate comparison.
+- Skill matching.
+- HR analytics.
 
-## Internship
+## ⚠️ Limitations
 
-**Organization:** Future Interns  
-**Program:** Machine Learning Internship  
-**Task:** Task 3 – Resume Screening System  
-**Year:** 2026
+- Results depend on the quality and structure of the available text data.
+- Different descriptions of similar skills may affect matching.
+- Similarity scores do not represent a complete evaluation of candidates.
+- Human review is necessary before making recruitment decisions.
+
+## 🔮 Future Enhancements
+
+- PDF and DOCX resume parsing.
+- Advanced semantic matching.
+- Interactive web-based dashboard.
+- Improved skill extraction.
+- Multiple job description comparisons.
+- Enhanced candidate analytics.
+
+## 👩‍💻 Developer
+
+**Julakanti Srisai Keerthana**
+
+B.Tech – Computer Science and Engineering (AI & ML)  
+MNR University
+
+## 🏢 Internship Details
+
+- **Organization:** Future Interns
+- **Domain:** Machine Learning
+- **Task Number:** Task 3
+- **Project:** AI Resume Screening System
+
+## 📌 Conclusion
+
+This project demonstrates the practical application of Machine Learning and Natural Language Processing in recruitment-related tasks.
+
+By combining text preprocessing, TF-IDF vectorization, Cosine Similarity, candidate ranking, and visualization, the project provides a structured approach to resume screening and candidate analysis.
 
 ---
 
-*Developed as part of the Future Interns Machine Learning Internship 2026.*
+⭐ If you find this project interesting, consider giving this repository a star!
+
+**#FutureInterns #MachineLearning #ArtificialIntelligence #Python #NLP #ResumeScreening #DataScience**
