@@ -1,0 +1,7 @@
+Candidate,Resume,Cleaned_Resume,Match_Score,Extracted_Skills,Missing_Skills,Rank
+Candidate A,Python machine learning data science pandas numpy SQL,python machine learning data science pandas numpy sql,72.53,"['python', 'machine learning', 'data science', 'pandas', 'numpy', 'sql']",['scikit learn'],1
+Candidate E,Python NLP machine learning scikit learn data science,python nlp machine learning scikit learn data science,59.0,"['python', 'machine learning', 'data science', 'nlp', 'scikit learn']","['pandas', 'numpy', 'sql']",2
+Candidate C,Machine learning deep learning Python TensorFlow AI,machine learning deep learning python tensorflow ai,22.57,"['python', 'machine learning', 'deep learning', 'tensorflow']","['data science', 'pandas', 'numpy', 'sql', 'scikit learn']",3
+Candidate D,Data analysis SQL Excel Python statistics,data analysis sql excel python statistics,20.49,"['python', 'sql', 'excel', 'statistics']","['machine learning', 'data science', 'pandas', 'numpy', 'scikit learn']",4
+Candidate B,Python Java HTML CSS JavaScript web development,python java html css javascript web development,3.57,"['python', 'java', 'html', 'css', 'javascript']","['machine learning', 'data science', 'pandas', 'numpy', 'sql', 'scikit learn']",5
+Candidate F,Java C++ database management software development,java c database management software development,0.0,['java'],"['python', 'machine learning', 'data science', 'pandas', 'numpy', 'sql', 'scikit learn']",6
